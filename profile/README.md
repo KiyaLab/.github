@@ -16,13 +16,13 @@
 </td>
 </tr>
 <tr>
-<td><a href="https://github.com/tsawke/kiya-days"><strong>Source</strong></a> / <a href="https://github.com/tsawke/kiya-days#run-it-locally">Run&nbsp;locally</a></td>
-<td><a href="https://github.com/tsawke/venuesift"><strong>Source</strong></a> / <a href="https://github.com/tsawke/venuesift#run-locally">Run&nbsp;locally</a></td>
+<td><a href="https://github.com/KiyaLab/kiya-days"><strong>Source</strong></a> / <a href="https://github.com/KiyaLab/kiya-days#run-it-locally">Run&nbsp;locally</a></td>
+<td><a href="https://github.com/KiyaLab/venuesift"><strong>Source</strong></a> / <a href="https://github.com/KiyaLab/venuesift#run-locally">Run&nbsp;locally</a></td>
 </tr>
 </table>
 
 ## Contribute
 
-Has a submission deadline changed? [Report it on VenueSift](https://github.com/tsawke/venuesift/issues/new?template=date.md) with a link to the official call for papers.
+Has a submission deadline changed? [Report it on VenueSift](https://github.com/KiyaLab/venuesift/issues/new?template=date.md) with a link to the official call for papers.
 
-For code contributions, start with the developer guides for [Kiya Days](https://github.com/tsawke/kiya-days/blob/main/CONTRIBUTING.md) and [VenueSift](https://github.com/tsawke/venuesift/blob/main/CONTRIBUTING.md).
+For code contributions, start with the developer guides for [Kiya Days](https://github.com/KiyaLab/kiya-days/blob/main/CONTRIBUTING.md) and [VenueSift](https://github.com/KiyaLab/venuesift/blob/main/CONTRIBUTING.md).
