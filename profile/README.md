@@ -1,21 +1,23 @@
-<a href="https://kiyalab.com/"><img src="./assets/cover.jpg" width="100%" alt="Kiya Lab"></a>
+<a href="https://kiyalab.com/"><img src="https://raw.githubusercontent.com/KiyaLab/.github/main/profile/assets/cover.jpg" width="100%" alt="Kiya Lab"></a>
 
 <p align="center">Open-source tools for research and everyday planning &nbsp; | &nbsp; <a href="https://kiyalab.com/"><strong>kiyalab.com</strong></a></p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://days.kiyalab.com/"><img src="./assets/kiya-days.webp" width="100%" alt="Kiya Days showing a countdown and a new event with a time zone picker"></a>
-<h3>Kiya Days</h3>
-<p>Track anniversaries, Chinese lunar birthdays and deadlines across time zones. Share a date with family or teammates while keeping your notes, photos and reminders private.</p>
-<p><a href="https://days.kiyalab.com/"><strong>Open app</strong></a> &nbsp; / &nbsp; <a href="https://github.com/tsawke/kiya-days">Source</a> &nbsp; / &nbsp; <a href="https://github.com/tsawke/kiya-days#run-it-locally">Run locally</a></p>
+<a href="https://days.kiyalab.com/"><img src="https://raw.githubusercontent.com/KiyaLab/.github/main/profile/assets/kiya-days.webp" width="100%" alt="A New Year's Day countdown in Kiya Days"></a>
+<h3><a href="https://days.kiyalab.com/">Kiya Days</a></h3>
+<p>Track lunar birthdays and deadlines across time zones. Share dates while keeping your notes and reminders private.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://venuesift.com/"><img src="./assets/venuesift.webp" width="100%" alt="VenueSift showing conference rankings, submission rounds and a deadline countdown"></a>
-<h3>VenueSift</h3>
-<p>Compare journals and conferences by subject and ranking. Check past submission rounds, see deadlines in your time zone and get email reminders for venues you follow.</p>
-<p><a href="https://venuesift.com/"><strong>Open app</strong></a> &nbsp; / &nbsp; <a href="https://github.com/tsawke/venuesift">Source</a> &nbsp; / &nbsp; <a href="https://github.com/tsawke/venuesift#run-locally">Run locally</a></p>
+<a href="https://venuesift.com/"><img src="https://raw.githubusercontent.com/KiyaLab/.github/main/profile/assets/venuesift.webp" width="100%" alt="Conference rankings and submission dates in VenueSift"></a>
+<h3><a href="https://venuesift.com/">VenueSift</a></h3>
+<p>Compare journals and conferences by subject and ranking. Get an email when a submission deadline approaches.</p>
 </td>
+</tr>
+<tr>
+<td><a href="https://github.com/tsawke/kiya-days"><strong>Source</strong></a> / <a href="https://github.com/tsawke/kiya-days#run-it-locally">Run&nbsp;locally</a></td>
+<td><a href="https://github.com/tsawke/venuesift"><strong>Source</strong></a> / <a href="https://github.com/tsawke/venuesift#run-locally">Run&nbsp;locally</a></td>
 </tr>
 </table>
 
